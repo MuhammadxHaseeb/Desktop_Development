@@ -1,0 +1,40 @@
+C:\Users\hp\Desktop\PMS\Policetutor\bin\Debug\Policetutor.exe.config
+C:\Users\hp\Desktop\PMS\Policetutor\bin\Debug\Policetutor.exe
+C:\Users\hp\Desktop\PMS\Policetutor\bin\Debug\Policetutor.pdb
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.Login.resources
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.Splash.resources
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.Properties.Resources.resources
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.exe
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.pdb
+C:\Users\hp\Desktop\PMS\PoliceTutor\obj\Debug\Policetutor.Cases.resources
+C:\Users\hp\Desktop\PMS\PoliceTutor\obj\Debug\Policetutor.Dashboard.resources
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.Charges.resources
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.Criminals.resources
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.Polices.resources
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.Presentation.Equipment.resources
+C:\Users\hp\Desktop\PMS\Policetutor\bin\Debug\Policetutor.exe.manifest
+C:\Users\hp\Desktop\PMS\Policetutor\bin\Debug\Policetutor.application
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.TrustInfo.xml
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.exe.manifest
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.application
+C:\Users\hp\Desktop\PMS\Policetutor\obj\Debug\Policetutor.Resource1.resources
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.csproj.AssemblyReference.cache
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.exe.config
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.Cases.resources
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.Charges.resources
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.Criminals.resources
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.Dashboard.resources
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.Presentation.Equipment.resources
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.Login.resources
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.Polices.resources
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.Splash.resources
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.Properties.Resources.resources
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.Resource1.resources
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.csproj.GenerateResource.cache
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.csproj.CoreCompileInputs.cache
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.TrustInfo.xml
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.exe
+D:\Paradise02\Police_Project -1069\Police_Project -1069\Police Code\obj\Debug\Policetutor.pdb
